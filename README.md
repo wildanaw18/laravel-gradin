@@ -114,4 +114,7 @@ php artisan test
 
 # Memeriksa code style (Laravel Pint)
 ./vendor/bin/pint --test
+
+# Menjalankan Playwright E2E tests (pastikan sudah `npm install` & `npx playwright install chromium`)
+npx playwright test
 ```
